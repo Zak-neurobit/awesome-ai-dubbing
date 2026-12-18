@@ -30,7 +30,7 @@ Entries are alphabetical within each group. Each provider appears once. A provid
 
 - [Deepdub](https://deepdub.ai/solution/media-entertainment) - media dubbing through hybrid and automated options, with dubbing professionals responsible for review, approval and final delivery (read 27 November 2026).
 - [Iyuno](https://www.iyuno.com/) - dubbing for entertainment studios and media companies, combining voice talent with AI-assisted workflows (read 27 November 2026).
-- [Spelo](https://spelo.ai/) - AI dubbing for films and series, with an editor for each line's words, voice, emotion, timing, speed and volume; priced per title by quote (ours; checked 28 November 2026).
+- [Spelo](https://spelo.ai/) - AI dubbing for films and series, with an editor for each line's words, voice, emotion, timing, speed and volume; 15 free minutes, then top-ups from US$10 at US$1.20 to US$1.50 a minute (ours; checked 19 December 2026).
 - [ZOO Digital](https://www.zoodigital.com/services/dubbing/) - multilingual lip-sync dubbing and voice-over, with a network of actors and directors (read 27 November 2026).
 
 ## Voice platforms used for dubbing
